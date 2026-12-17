@@ -1,0 +1,30 @@
+{
+  "student": [
+    {
+      "id": "101",
+      "name": "mahesh",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Mahesh_Babu_in_Spyder.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "id": "103",
+      "name": "Virat kohli",
+      "image": "https://im.rediff.com/cricket/2022/sep/08vk.gif"
+    },
+    {
+      "id": "104",
+      "name": "Dev padikkal",
+      "image": "https://static.toiimg.com/thumb/msid-82026925,width-400,resizemode-4/82026925.jpg"
+    },
+    {
+      "id": "105",
+      "name": "chai",
+      "image": "https://www.teluguone.com/tmdbuserfiles/naga-chaitanya.jpg"
+    },
+    {
+      "name": "ravi teja",
+      "image": "https://c.saavncdn.com/artists/Ravi_Teja_004_20240530124448_500x500.jpg",
+      "id": "iZiJMbKeh9Y"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
